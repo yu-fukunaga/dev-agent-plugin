@@ -1,0 +1,17 @@
+{
+  "name": "dev-agent-plugin",
+  "owner": {
+    "name": "Yu Fukunaga",
+    "url": "https://github.com/yu-fukunaga"
+  },
+  "metadata": {
+    "description": "Development skills for Claude Code and Antigravity (agy)."
+  },
+  "plugins": [
+    {
+      "name": "yu-dev",
+      "source": "./",
+      "description": "Development skills for Claude Code and Antigravity (agy)."
+    }
+  ]
+}

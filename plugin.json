@@ -1,0 +1,19 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "yu-dev",
+  "displayName": "yu-dev",
+  "description": "Development skills for Claude Code and Antigravity (agy).",
+  "version": "0.1.0",
+  "author": {
+    "name": "Yu Fukunaga",
+    "url": "https://github.com/yu-fukunaga"
+  },
+  "homepage": "https://github.com/yu-fukunaga/dev-agent-plugin",
+  "repository": "https://github.com/yu-fukunaga/dev-agent-plugin",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "claude-code",
+    "antigravity"
+  ]
+}
