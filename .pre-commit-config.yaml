@@ -2,6 +2,15 @@ default_install_hook_types: [pre-commit, pre-push]
 default_stages: [pre-commit]
 
 repos:
+  - repo: local
+    hooks:
+      - id: betterleaks
+        name: betterleaks
+        # Needs betterleaks v2 (v1 has no `stdin --git-diff`)
+        entry: bash -o pipefail -c 'git diff --cached --no-ext-diff --no-textconv --no-color --src-prefix=a/ --dst-prefix=b/ | betterleaks stdin --git-diff --redact --no-banner'
+        language: system
+        pass_filenames: false
+
   - repo: https://github.com/yu-fukunaga/pre-commit-hooks
     rev: v0.1.0
     hooks:
