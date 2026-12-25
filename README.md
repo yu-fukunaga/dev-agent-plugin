@@ -26,7 +26,7 @@ agy plugin install https://github.com/yu-fukunaga/dev-agent-plugin
 | `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json` | Claude Code |
 | `.pre-commit-config.yaml` | [pre-commit](https://pre-commit.com/) (hooks this repository uses on itself) |
 
-Keep the version in both `plugin.json` files in sync.
+The `plugin.json` files have no `version` on purpose: every push to `main` is a new release.
 
 ## Adding a skill
 
